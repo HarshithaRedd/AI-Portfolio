@@ -159,3 +159,23 @@
 3. Product memo showing stakeholder needs, trade-offs, requirements, and delivery plan
 4. Evaluation dataset/report measuring quality, failures, reliability, latency, and cost
 5. RAG or tool-using AI demo with architecture diagram and technical explanation
+
+
+# Top 5 Repeated Requirements
+
+These appeared across the 10 posts in some form, ranked by how central they were:
+
+1. **Product ownership** — discovery, roadmap, requirements, launch, adoption, and improvement  
+   **Kit project that proves it:** PM-2 — Perplexity teardown on 50 real tasks + v2 PRD
+
+2. **Generative AI, LLM, and agentic AI experience**  
+   **Kit project that proves it:** PM-3 — Refund-agent system design doc with safeguards
+
+3. **Cross-functional and stakeholder communication** — engineering, data science, customers, partners, and executives  
+   **Kit project that proves it:** PM-4 — Written answers to 9 real cases, plus PM-5 — 3-page written proposal in 3 hours
+
+4. **Evaluation, metrics, reliability, and measurable outcomes**  
+   **Kit project that proves it:** PM-1 — PolicyPal prototype that fails safely + 30-case eval
+
+5. **Technical systems knowledge** — APIs, data pipelines, cloud, retrieval/RAG, tool use, Python, and SQL  
+   **Kit project that proves it:** PM-3 — Refund-agent system design doc with safeguards, supported by PM-1 — PolicyPal prototype
