@@ -1,174 +1,143 @@
-# Target AI PM Job Posts
+# Target Entry-Level AI PM Job Posts
 
-## 1. MassMutual — AI Product Manager
-[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4502903920&keywords=AI%20Product%20Manager&origin=SEMANTIC_SEARCH_LANDING_PAGE)
-
-**Repeated requirements**
-- 6+ years of product or complex cross-functional strategy experience
-- 1+ year of AI/ML, generative AI, and agentic AI experience
-- Model lifecycle and data pipelines
-- Partnering with engineers and data scientists to ship production AI
-- Product roadmap, prioritization, value metrics, and adoption
-- Stakeholder and executive communication
-- Agile, Jira, and Confluence
-
----
-
-## 2. EY — AI Product Manager
-[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4496131318&keywords=AI%20Product%20Manager&origin=SEMANTIC_SEARCH_LANDING_PAGE)
-
-**Repeated requirements**
-- 6–8+ years of product experience
-- 1–2 years of ML, GenAI, LLM, or agentic product experience
-- Discovery through launch and adoption
-- Measurable outcomes
-- AI evaluation, hallucination, bias, drift, privacy, security, human oversight, and monitoring
-- APIs, cloud, data pipelines, and SaaS
-- Agile, Jira, Confluence, and executive communication
-
----
-
-## 3. 7AI — AI Product Manager
-[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4395878196&keywords=AI%20Product%20Manager&origin=SEMANTIC_SEARCH_LANDING_PAGE)
-
-**Repeated requirements**
-- 5+ years of product development experience
-- Hands-on LLMs and AI coding tools
-- Rapid prototyping
-- GenAI systems, RAG pipelines, agentic workflows, and evaluation frameworks
-- Concept-to-launch ownership
-- Technical product definition and user impact
-- Cross-functional work with engineering and security research
-
----
-
-## 4. Zelis — Product Manager - AI
-[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4501166514&keywords=AI%20Product%20Manager&origin=JOB_SEARCH_PAGE_LOCATION_SUGGESTION&geoId=103644278)
-
-**Repeated requirements**
-- 3+ years of technical product management experience
-- Data science, ML, GenAI, and analytics
-- SQL, Python, R, Spark, AWS, Azure, and Snowflake
-- AI lifecycle and use-case intake
-- Business requirements and technical documentation
-- KPIs and cross-functional delivery
-- Agile, Jira, Confluence, and stakeholder communication
-
----
-
-## 5. American Express — Applied AI Product Manager
-[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4499781497&keywords=AI%20Product%20Manager&origin=JOB_SEARCH_PAGE_LOCATION_SUGGESTION&geoId=103644278)
-
-**Repeated requirements**
-- 3+ years of product management or tech consulting experience
-- Discovery through launch, adoption, and improvement
-- Agentic experiences, retrieval, tool use, memory/context management, and evaluation
-- Prototyping agentic workflows with APIs, tools, or code
-- Experimentation, analytics, traces, and user feedback
-- Quality, reliability, latency, and cost trade-offs
-- Agile and stakeholder communication
-
----
-
-## 6. BLACKCLOAK — Product Manager, Applied AI
-[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4504128751&keywords=%20Product%20Manager%20LLM&origin=JOB_SEARCH_PAGE_JOB_FILTER&f_TPR=r86400)
-
-**Repeated requirements**
-- 2–5 years of product management or a nearby role
-- Shipping software people use
-- Retrieval, memory, evaluation, functional access, and agent design
-- Roadmap ownership, requirements, and success criteria
-- Technical design reviews and prototyping with AI tools
-- Launch execution and outcome measures
-- Strong written communication
-- Cybersecurity or privacy interest
-
----
-
-## 7. Bloomberg — Product Manager - Enterprise Data
-[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4503950196&keywords=%20Product%20Manager%20LLM&origin=JOB_SEARCH_PAGE_JOB_FILTER&f_TPR=r86400)
-
-**Repeated requirements**
-- 5+ years of finance or technology experience
-- Machine learning or quantitative trading background
-- Unstructured text, NLP, text analytics, and LLM pipelines
-- Python or SQL
-- ETL and data management
-- Data quality checks and quantitative research
-- Client needs, technical documentation, and communication
-
----
-
-## 8. Anthropic — Product Management, Research
-[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4485784610&keywords=Product%20Manager%20LLM&origin=JOB_SEARCH_PAGE_JOB_FILTER&f_TPR=r604800)
-
-**Repeated requirements**
-- 5+ years of product management preferred
-- Launching and scaling products
-- Deep AI/ML and LLM understanding
-- Python and SQL
-- Research-to-product translation
-- Vision, strategy, roadmap, and execution
-- User insights converted into requirements and evaluations
-- First-principles thinking in ambiguity
-- Stakeholder influence across research and engineering
-
----
-
-## 9. Samsara — Applied Product Manager, AI Agents
+## 1. Samsara — Applied Product Manager, AI Agents
 [Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4503769156&keywords=Product%20Manager%20AI&origin=SEMANTIC_SEARCH_LANDING_PAGE)
 
 **Repeated requirements**
 - 1+ year of product management experience
-- Customer discovery and requirements
-- Technical workflow from problem through pilot or launch
-- Hands-on AI agents and automations using APIs, operational data, and tools
-- Reading/writing code and debugging integrations
+- Customer discovery, requirements, and technical workflow from problem through pilot/launch
+- Hands-on AI agents/automations using APIs, operational data, and tools
+- Read/write code and debug integrations
 - Edge-case testing, reliability, human review, and guardrails
-- Documentation and customer handoff
-- Frequent travel for on-site customer engagements
+- Documentation, customer handoff, and frequent travel
 
 ---
 
-## 10. Microsoft — Product Manager
+## 2. Microsoft — Product Manager
 [Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4500003256&keywords=Product%20Manager%20AI&origin=SEMANTIC_SEARCH_LANDING_PAGE)
 
 **Repeated requirements**
-- 2+ years of product, service, or program management, or software development
+- 2+ years of product/service/program management or software development
 - Developing AI agents and automation solutions
 - Partner co-building and enablement
 - Security workload knowledge
-- Turning customer scenarios into problem statements, requirements, and trade-offs
-- Product metrics, adoption, and market launch
-- Technical thought leadership and executive communication
+- Turn customer scenarios into problem statements, requirements, and trade-offs
+- Product metrics, adoption, market launch, and executive communication
+
+---
+
+## 3. Stripe — Product Manager: New Grad Accelerator
+[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4467943123&keywords=Product%20Manager%20AI&origin=JOB_SEARCH_PAGE_JOB_FILTER)
+
+**Repeated requirements**
+- New grad or 0–2 years of professional experience
+- CS or engineering degree
+- Evidence of building through internships, personal projects, or school
+- AI-enabled builder: solve problems, write code, ship features, iterate quickly
+- User empathy and end-to-end ownership
+- Discovery, design, implementation, deployment, and iteration
+
+---
+
+## 4. Assort Health — Product Manager, AI Agents
+[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4491275872&keywords=Product%20Manager%20AI&origin=JOB_SEARCH_PAGE_JOB_FILTER)
+
+**Repeated requirements**
+- 1–3+ years developing and shipping technical products
+- Previous Product Manager or equivalent experience
+- Lead AI agents from concept to launch and continuous improvement
+- Own 0→1 workstreams and define requirements
+- Work directly with customers on workflows and bottlenecks
+- Partner with engineering, design, sales, and operations
+
+---
+
+## 5. Hello Patient — AI Agent Product Manager, Agent Deployment
+[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4487560224&keywords=Product%20Manager%20AI&origin=JOB_SEARCH_PAGE_JOB_FILTER)
+
+**Repeated requirements**
+- 1+ years in conversational design, voice UX, or a closely related field
+- Hands-on building AI agents or conversational systems from scratch
+- Prompt engineering, conversation flows, intents, tool calls, and RAG knowledge bases
+- Translate customer workflows into agent behavior
+- Author evaluations and simulation scenarios for agent quality
+- Technical fluency with agent platforms, APIs, and integrations
+
+---
+
+## 6. NVIDIA — Product Manager - Open Models
+[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4468765977&keywords=AI%20Product%20Manager&origin=JOB_SEARCH_PAGE_JOB_FILTER)
+
+**Repeated requirements**
+- 2+ years in PM, TPM, partner engineering, developer relations, software engineering, or related technical role
+- Technical degree or equivalent experience
+- Working knowledge of Hugging Face, PyTorch, Ollama, SGLang, or vLLM
+- Read, run, and make minor updates to Python code
+- Inference, fine-tuning, evaluation, model deployment, and GPU acceleration
+- Product requirements, launch plans, documentation, and developer feedback
+
+---
+
+## 7. The Home Depot — PRODUCT MANAGER - SERVICES
+[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4496209443&keywords=AI%20Product%20Manager&origin=JOB_SEARCH_PAGE_JOB_FILTER)
+
+**Repeated requirements**
+- Minimum 1 year of work experience; 1–3 years relevant experience preferred
+- Own data or analytics products from intake through adoption and measurement
+- Product strategy, priorities, goals, metrics, and analytics
+- User research, user stories, MVP, backlog, and release planning
+- Experiments, pilots, or A/B tests
+- Manage AI and machine learning–enabled products
+
+---
+
+## 8. Google — Product Manager I, Education AI Platform and Classroom Integrations
+[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4499336670&keywords=AI%20Product%20Manager&origin=JOB_SEARCH_PAGE_JOB_FILTER)
+
+**Repeated requirements**
+- 3 years in product management or a related technical role
+- 1 year taking technical products from conception to launch
+- 1 year building/shipping GenAI or LLM-powered products or AI agents
+- Evaluation frameworks, LLM-as-a-judge/autoraters, and regression suites
+- Requirements, evaluation sets, and success metrics
+- Cross-functional work with engineering, UX, privacy, safety, legal, and GTM
+
+---
+
+## 9. Hewlett Packard Enterprise — AIOps Product Manager Graduate
+[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4503400337&keywords=AI%20Product%20Manager&origin=JOB_SEARCH_PAGE_JOB_FILTER)
+
+**Repeated requirements**
+- Currently completing or recently completed a Master’s degree or MBA
+- Technical bachelor’s degree or related field
+- Interest in product management, AIOps, and enterprise technology
+- Analytical problem-solving and comfort working with data
+- Customer requirements, market analysis, and business cases
+- AIOps, ML, anomaly detection, root-cause analysis, GenAI, and agentic workflows
+- Metrics for model quality, accuracy, adoption, efficiency, and customer value
+
+---
+
+## 10. ADUSA Distribution — Product Manager, Supply Chain Data
+[Open post](https://www.linkedin.com/jobs/search-results/?currentJobId=4502946081&keywords=product%20Manager%20AI&origin=JOB_SEARCH_PAGE_JOB_FILTER)
+
+**Repeated requirements**
+- 2+ years relevant experience
+- Product strategy, roadmap prioritization, and full-lifecycle ownership
+- Cross-functional work with business, technology, analytics, UX, and QA teams
+- Scope, requirements, use cases, test cases, and design specifications
+- Success metrics and analysis of results
+- Jira, Confluence, SQL, PowerBI, Python, Microsoft Azure, and Agile
+- Data science and machine learning for automated decisions
 
 ---
 
 # Top 5 Repeated Requirements
 
-1. **Product ownership** — discovery, roadmap, requirements, launch, adoption, and improvement
-2. **Generative AI, LLM, and agentic AI** product experience
-3. **Cross-functional communication** with engineering, data science, customers, and executives
-4. **Evaluation and metrics** — measurable outcomes, reliability, and continuous improvement
-5. **Technical systems knowledge** — APIs, data pipelines, cloud, retrieval/RAG, tool use, Python, and SQL
-
-# Project Proof for Each
-
-1. AI product teardown with user problem, roadmap, launch plan, and adoption metrics
-2. Working agentic AI prototype with a clear user workflow
-3. Product memo showing stakeholder needs, trade-offs, requirements, and delivery plan
-4. Evaluation dataset/report measuring quality, failures, reliability, latency, and cost
-5. RAG or tool-using AI demo with architecture diagram and technical explanation
-
-
-# Top 5 Repeated Requirements
-
-These appeared across the 10 posts in some form, ranked by how central they were:
-
-1. **Product ownership** — discovery, roadmap, requirements, launch, adoption, and improvement  
+1. **Product ownership** — discovery, requirements, roadmap, launch, adoption, and improvement  
    **Kit project that proves it:** PM-2 — Perplexity teardown on 50 real tasks + v2 PRD
 
-2. **Generative AI, LLM, and agentic AI experience**  
+2. **Generative AI, LLM, agent, and ML product experience**  
    **Kit project that proves it:** PM-3 — Refund-agent system design doc with safeguards
 
 3. **Cross-functional and stakeholder communication** — engineering, data science, customers, partners, and executives  
@@ -177,5 +146,5 @@ These appeared across the 10 posts in some form, ranked by how central they were
 4. **Evaluation, metrics, reliability, and measurable outcomes**  
    **Kit project that proves it:** PM-1 — PolicyPal prototype that fails safely + 30-case eval
 
-5. **Technical systems knowledge** — APIs, data pipelines, cloud, retrieval/RAG, tool use, Python, and SQL  
+5. **Technical systems and data skills** — APIs, tool use, RAG, Python, SQL, cloud, and integrations  
    **Kit project that proves it:** PM-3 — Refund-agent system design doc with safeguards, supported by PM-1 — PolicyPal prototype
