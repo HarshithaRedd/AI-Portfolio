@@ -94,48 +94,48 @@ I would want to check this with 50 research tasks, counting important claims, an
 
 ---
 
-## 3. [One AI feature inside a product I use]
+## 3. InstagramLA
 
 ### User + job
 - Who is this for?
 - What job does it help them do?
 
 ### 5 tasks I tried
-1. Exact task/prompt:
-   - What worked:
-   - What was weak:
-   - Number/evidence:
+1. Exact task/prompt: I opened reels and checked the first 10 recommendations
+   - What worked: The pilot, marathi song, dating, and smut-books
+   - What was weak: I passed on weight-lifting, bland proposal, pitch and pair nyc, slogan tshirt
+   - Number/evidence:4/10 were of my interest. 1 is neutral and the rest 5 are a pass.
 
-2. Exact task/prompt:
-   - What worked:
-   - What was weak:
-   - Number/evidence:
+2. Exact task/prompt: AI Product Management
+   - What worked: Found 3 very relatable tasks.
+   - What was weak: too many vague roadmaps, long courses, no hands on guide, low-info posts
+   - Number/evidence: 3 out 10 matched my interest.
 
-3. Exact task/prompt:
-   - What worked:
-   - What was weak:
-   - Number/evidence:
+3. Exact task/prompt: Explore
+   - What worked: Explore knows you well — proposal, smut, pilot, Friends, dating energy
+   - What was weak:Hyderabadi and job-search tool missed; 2 passes had no topic named
+   - Number/evidence: 7 out of 10 are watch and 3 are a pass. 
 
-4. Exact task/prompt:
-   - What worked:
-   - What was weak:
-   - Number/evidence:
+4. Exact task/prompt: Tap not interested
+   - What worked:feed matched me better. Smut is winning. 
+   - What was weak: Has 2 neutrals still slipped in
+   - Number/evidence: 9/11 yes after Not interested
 
-5. Exact task/prompt:
-   - What worked:
-   - What was weak:
-   - Number/evidence:
+5. Exact task/prompt: Pilot Training
+   - What worked: LiveATC conversations and DGCA exams caught you
+   - What was weak: same visa/pilot guy repeated; too many instructions you already know
+   - Number/evidence: Same guy came thrice in 10 times
 
-### Overall
-- What worked best:
-- Failure 1:
-  - Exact task/prompt:
-  - What went wrong:
+### Overall 
+- What worked best: Tap not interested
+- Failure 1: 
+  - Exact task/prompt: Pilot Training
+  - What went wrong: same visa/pilot guy repeated; too many instructions you already know
 - Failure 2:
-  - Exact task/prompt:
-  - What went wrong:
-- First change I would ship:
-- How I would measure it:
+  - Exact task/prompt: AI Product Management
+  - What went wrong:  too many vague roadmaps, long courses, no hands on guide, low-info posts
+- First change I would ship: If i search anything it should a curated list of everything related to the topic. It same the same guy's 3 different videos talking about "how to become a pilot on a Visa" . I'd have videos about, ground exams, procedure, duration, cost, and instructions. Like the whole package. same goe with AI product Management
+- How I would measure it: I would check it for 30 different topics and see if it is talking about every step neeeded in the procedure or not. And continuously improve until it does.
 
 ---
 
@@ -144,10 +144,10 @@ I would want to check this with 50 research tasks, counting important claims, an
 Question: What's your favorite AI product, and why? How do you use AI day to day?
 
 My 2-minute answer:
-- My favorite product is:
-- The user/job it serves is:
-- I use it for:
-- One thing it does well, with evidence:
-- One failure I found:
-- First change I would ship:
-- How I would measure success:
+- My favorite product is: Instagram
+- The user/job it serves is: Adapts to your taste and gives better reels that matches your interest. 
+- I use it for: I use to relax, learn, and discover new things. I got to go know about a lot of new roles, finances, and arts through it.
+- One thing it does well, with evidence: It keeps improving to show you your preferred reels based on your interaction.
+- One failure I found: Any random search will dump 3-4 similar vague reels
+- First change I would ship: If I had to look up something and found the reels I would probably give a pp-up asking is this what you are looking for?
+- How I would measure success: If I find more watch videos in 10 results, and it is staying consistent and eveolving with my taste. I will also make sure it doesn't go below the threshold ,atleast 7/10 an average.
