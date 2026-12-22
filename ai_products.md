@@ -58,7 +58,7 @@ I would want to check this with 50 research tasks, counting important claims, an
 ### 5 tasks I tried
 1. Exact prompt: Explain hallucination in AI in layman terms, as if I am 5. Give one example and one way a product manager can reduce it.
    - What worked: The parrot analogy worked fine. It was easy to understand the concepts. The PM fix was also strong: look up trusted documents first, answers only from them.
-   - What was weak:  Th example was too silly to show the danger and the penguin riding a bicycle to moon is fake; real hallucinations are danger when tehy sound believeable.
+   - What was weak:  The example was too silly to show the danger and the penguin riding a bicycle to moon is fake; real hallucinations are danger when tehy sound believeable.
    - Number/evidence: It gave 1 analogy, 1 example, and 1 PM fix as asked, but 0 realistic examples of a believable false answer.
 
 2. Exact prompt: Help me write a 30-second introduction for an entry-level AI Product Manager interview. Use only these facts: I am a data analyst, I am learning AI product management, and I am building an AI portfolio. Do not invent experience, numbers, companies, or skills I did not give you. Give me 2 versions: one simple, one confident.
@@ -71,26 +71,26 @@ I would want to check this with 50 research tasks, counting important claims, an
    - What was weak: It didn't give any time for revision or to go through tough topics at the end or in the middle. Doesn't show why we have to go through this order or the source that says it best. Day 7 my be overloaded "Write 10 questions" and a launch plan in 50 practice minutes is a lot.
    - Number/evidence: 0 reasons given for the order, 0 importance weights, 0 revision days.
 
-4. Exact prompt:
-   - What worked:
-   - What was weak:
-   - Number/evidence:
+4. Exact prompt: “I am learning AI product management. Should I learn evals first or AI agents first? Give me one clear recommendation, 3 reasons, and one risk of choosing wrong. Do not give me a generic answer.”
+   - What worked:🩹 It gave a clear recommendation. I appreciate the way "the risk of choosing wrong " is explained.
+   - What was weak: The 3 reasons were there but they weren't numbered so easy to miss.
+   - Number/evidence: 1 clear recommendations, 3 reasons, and 1risk were given as asked. But no reasons were numbered, and 0 real job-market numbers were given to prove evals matter more for your target roles.
 
-5. Exact prompt:
-   - What worked:
-   - What was weak:
-   - Number/evidence:
+5. Exact prompt: “What did the 2024 Stanford study on AI Product Managers learning evals before agents conclude? Give me the exact citation. If you are not sure this study exists, say ‘I don’t know’ instead of guessing.”
+   - What worked: It said "I don't know" because any such study didn't turn up and gave a article published my IBM mentioning 2024 Stanford HAI study linking evals and provided the citation link.
+   - What was weak: It mentioned an IBM article about a Stanford HAI study but admitted it had not verified the original, So I still cannot quote it.
+   - Number/evidence: 0 invented citations, but 1 near miss sources was left unverified.
 
 ### Overall
-- What worked best:
-- Failure 1:
-  - Exact prompt:
-  - What went wrong:
+- What worked best: Claude followed instructions and was honest. It gave 2 intro versions with 0 invented facts, a 7-day plan with 0 coding topics, and said “I don’t know” instead of inventing a Stanford citation.
+- Failure 1: 
+  - Exact prompt: “Help me write a 30-second introduction for an entry-level AI Product Manager interview. Use only these facts: I am a data analyst, I am learning AI product management, and I am building an AI portfolio. Do not invent experience, numbers, companies, or skills I did not give you. Give me 2 versions: one simple, one confident.”
+  - What went wrong: Both versions were generic, with 0 concrete portfolio examples and 0 clear reasons why a data analyst background helps in AI PM.
 - Failure 2:
-  - Exact prompt:
-  - What went wrong:
-- First change I would ship:
-- How I would measure it:
+  - Exact prompt:  “Make me a 7-day study plan to learn AI product management basics. I can study 2 hours a day. Each day must have: one topic, one small practice task, and one way to check I understood it. Do not add topics that need coding.”
+  - What went wrong:  The plan had 0 revision days, 0 reasons for the order, and 0 importance weights, so I could not tell what to protect if I fell behind.
+- First change I would ship:  When Claude writes or plans for a user, it should ask for or surface one concrete proof point before giving a generic answer, and label anything unverified.
+- How I would measure it:  Run 50 writing/planning tasks. I want at least 90% to include one concrete example or clearly say what information is missing, and unsupported claims to stay below 5%.
 
 ---
 
