@@ -1,0 +1,153 @@
+# AI Products Teardown
+
+## 1. Perplexity
+
+### User + job
+- Who is this for: Someone searching a topic and needs facts and sources
+- What job does it help them do: Help them fetch all the relevant information summarize the needed and  provide sources, helping in making a decision..
+
+### 5 tasks I tried
+1. Exact prompt: What are the best entry-level AI Product Manager skills to learn first in 2026? Give sources. 
+   - What worked: It gave a response orderly, product fundamentals first and then followed by LLMs, RAGs and agents attaching relevant links where needed. And the skills rating too.
+   - What was weak: Not clear if the skills rating is for entry level or AI PM in general
+   - Number/evidence: Number evidence miss matches from site to site, without a clear explanation.
+
+2. Exact prompt: What entry-level AI Product Manager jobs are open right now in the US? Give company, location, date posted, and sources.
+   - What worked: The list is clear with the details of company, role , location (in few) and the posted date. Also has a recently closed jobs to have look at.
+   - What was weak: It couldn't confirm any of the jobs were open right now. It gave postings from as back as March 2025. FOunding Product Manager is truly not an entry level even if it says junior.
+   - Number/evidence: 0 out of 10 jobs were confirmed open by the employer.
+
+3. Exact prompt:Compare Perplexity, ChatGPT, and Gemini for research. Which is best for facts, writing, and planning? Give sources.
+   - What worked: It gave expertise of each site and what is it predominantly used for. Backing it up with a study and providing the link to it. And the practical workflow helps understand better.
+   - What was weak: It is judging itself against competitors, so self-preference is a real risk. Didn't mention anything about if the models hallucinated or only gives factful info and if it doesn't know anything will it say "I don't know"
+   - Number/evidence:It gave Perplexity 92%, ChatGPT 33%, and Gemini about 60% on a citation index, but that source was unverified and Gemini’s number was only an estimate. It also did not compare hallucination or “I don’t know” behavior
+
+4. Exact prompt: Explain precision, recall, and F1 score with one simple example. Give sources.
+   - What worked: Clearly states what each is and explains with the example. And answers the first thought why not average, why only Harmonic mean? 
+   - What was weak:  The pasted answer shows no visible sources, even though I asked for sources. It also uses TP, FP, and FN without first explaining them in simple words.
+   - Number/evidence: Better explanation with the example. Also says when to prioritize precision and recall. Precision 30/35 ≈ 86%, recall 30/40 = 75%, F1 ≈ 0.80. The math is correct, but 0/3 definitions show a visible source in the paste.
+
+5. Exact prompt: Does a bigger context window always make an AI smarter? Explain with sources.
+   - What worked: WHat a context window is? What happens if it is bigger? The evidence backed up by sources. And the practical effort.
+   - What was weak: Couldn't confirm how much newer models can improve.
+   - Number/evidence: It cited accuracy falling from about 95% to 60–70%, models losing about half their short-context accuracy by 32,000 tokens, and RAG being about 1,250× cheaper — but it admitted those figures were secondhand, reported, or rough.
+### Overall
+- What worked best: Perplexity was best at giving a clear answer, Structured research and sources
+- Failure 1: 
+  - Exact prompt:"What entry-level AI Product Manager jobs are open right now in the US? Give company, location, date posted, and sources."
+  - What went wrong: It pulled data from March 2025. Doesn't show if the jobs are open.
+    
+- Failure 2:"Compare Perplexity, ChatGPT, and Gemini for research. Which is best for facts, writing, and planning? Give sources."
+  - Exact prompt: It was judging itself aganist teh competitors. Self - Preference
+  - What went wrong: It gave perplexity, Gpt and Gemini as 92%, 33% and 60% and the citation wasn't verified.
+
+  
+- First change I would ship: I would add source-confidence and proper site links to it. Primary and valid source
+- How I would measure it: In my 5 tasks the important numbers were conflicting and came from a secondary source. I want atleast 90% of the source confidence when I run a test, and unsupported claims to fall.
+
+I would want to check this with 50 research tasks, counting important claims, and grading whether each claim has clear label.
+
+---
+
+## 2. [ChatGPT OR Claude OR Gemini — choose one]
+## Claude
+### User + job
+- Who is this for? Someone searching a topic and needs facts and help building an Answer
+- What job does it help them do? 
+
+### 5 tasks I tried
+1. Exact prompt: Explain hallucination in AI in layman terms, as if I am 5. Give one example and one way a product manager can reduce it.
+   - What worked: The parrot analogy worked fine. It was easy to understand the concepts. The PM fix was also strong: look up trusted documents first, answers only from them.
+   - What was weak:  Th example was too silly to show the danger and the penguin riding a bicycle to moon is fake; real hallucinations are danger when tehy sound believeable.
+   - Number/evidence: It gave 1 analogy, 1 example, and 1 PM fix as asked, but 0 realistic examples of a believable false answer.
+
+2. Exact prompt: Help me write a 30-second introduction for an entry-level AI Product Manager interview. Use only these facts: I am a data analyst, I am learning AI product management, and I am building an AI portfolio. Do not invent experience, numbers, companies, or skills I did not give you. Give me 2 versions: one simple, one confident.
+   - What worked: I love the two versions. Gives a basic idea though
+   - What was weak: Simple version is too bland and i want the confident version to be sound even more better.
+   - Number/evidence: 0 concrete portfolio examples and 0 clear reasons of how the transition from data analyst will help in becoming AI PM. Will there be any pros of the transitioning. Nothing mentioned.
+
+3. Exact prompt:“Make me a 7-day study plan to learn AI product management basics. I can study 2 hours a day. Each day must have: one topic, one small practice task, and one way to check I understood it. Do not add topics that need coding.”
+   - What worked: this is a good plan, stuff is segregated into Topic, Practice task, and Check your understanding. 
+   - What was weak: It didn't give any time for revision or to go through tough topics at the end or in the middle. Doesn't show why we have to go through this order or the source that says it best. Day 7 my be overloaded "Write 10 questions" and a launch plan in 50 practice minutes is a lot.
+   - Number/evidence: 0 reasons given for the order, 0 importance weights, 0 revision days.
+
+4. Exact prompt:
+   - What worked:
+   - What was weak:
+   - Number/evidence:
+
+5. Exact prompt:
+   - What worked:
+   - What was weak:
+   - Number/evidence:
+
+### Overall
+- What worked best:
+- Failure 1:
+  - Exact prompt:
+  - What went wrong:
+- Failure 2:
+  - Exact prompt:
+  - What went wrong:
+- First change I would ship:
+- How I would measure it:
+
+---
+
+## 3. [One AI feature inside a product I use]
+
+### User + job
+- Who is this for?
+- What job does it help them do?
+
+### 5 tasks I tried
+1. Exact task/prompt:
+   - What worked:
+   - What was weak:
+   - Number/evidence:
+
+2. Exact task/prompt:
+   - What worked:
+   - What was weak:
+   - Number/evidence:
+
+3. Exact task/prompt:
+   - What worked:
+   - What was weak:
+   - Number/evidence:
+
+4. Exact task/prompt:
+   - What worked:
+   - What was weak:
+   - Number/evidence:
+
+5. Exact task/prompt:
+   - What worked:
+   - What was weak:
+   - Number/evidence:
+
+### Overall
+- What worked best:
+- Failure 1:
+  - Exact task/prompt:
+  - What went wrong:
+- Failure 2:
+  - Exact task/prompt:
+  - What went wrong:
+- First change I would ship:
+- How I would measure it:
+
+---
+
+## PM-14 answer
+
+Question: What's your favorite AI product, and why? How do you use AI day to day?
+
+My 2-minute answer:
+- My favorite product is:
+- The user/job it serves is:
+- I use it for:
+- One thing it does well, with evidence:
+- One failure I found:
+- First change I would ship:
+- How I would measure success:
